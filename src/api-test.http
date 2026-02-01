@@ -1,0 +1,3 @@
+GET http://localhost:8080/api/applications
+###
+GET http://localhost:8080/api/applications/1/releases
